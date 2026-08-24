@@ -1,4 +1,3 @@
-"""Capa de Ruido: simula interferencias bit a bit."""
 import random
 
 def aplicar_ruido(bits, tasa_error):

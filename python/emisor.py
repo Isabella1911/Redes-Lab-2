@@ -1,4 +1,3 @@
-"""Capa de Aplicación (emisor): solicita mensaje, algoritmo y tasa de error, y lo envía."""
 from presentation import codificar_mensaje
 from enlace import calcular_integridad
 from ruido import aplicar_ruido

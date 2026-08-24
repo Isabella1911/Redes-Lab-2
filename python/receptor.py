@@ -1,4 +1,3 @@
-"""Capa de Aplicación (receptor): escucha, verifica integridad, decodifica y muestra."""
 from presentation import decodificar_mensaje
 from enlace import verificar_integridad
 from transmision import recibir_informacion

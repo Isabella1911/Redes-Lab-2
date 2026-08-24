@@ -1,11 +1,3 @@
-"""Capa de Transmisión: envío/recepción vía sockets TCP.
-
-Protocolo de trama (texto plano, terminado en '\n'):
-    ALGORITMO|TRAMA_BITS
-
-  - ALGORITMO: "hamming" o "crc32"
-  - TRAMA_BITS: string de '0'/'1' (datos + redundancia, ya con ruido aplicado)
-"""
 import socket
 
 def enviar_informacion(host, puerto, algoritmo, trama_bits):
